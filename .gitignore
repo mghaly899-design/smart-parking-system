@@ -1,0 +1,21 @@
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.a
+*.eep
+*.lst
+*.sym
+*.lss
+*.srec
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
